@@ -4,3 +4,5 @@ allowBuilds:
   core-js-pure: true
   unrs-resolver: true
 minimumReleaseAge: 1440 # 1 day in minutes.
+minimumReleaseAgeExclude:
+  - wp-deployer@3.0.0
