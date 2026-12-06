@@ -26,7 +26,6 @@
 		"format": "prettier . --write --log-level warn",
 		"lint:js": "wp-scripts lint-js ./src *.js",
 		"lint:js:fix": "wp-scripts lint-js ./src *.js --fix",
-		"lint-pkg-json": "wp-scripts lint-pkg-json",
 		"pot": "composer run-script pot",
 		"vendor": "composer install --no-dev --no-scripts -o",
 		"version": "easy-replace-in-files",
@@ -34,6 +33,7 @@
 		"prewpdeploy": "pnpm run deploy",
 		"wpdeploy": "wp-deployer"
 	},
+	"prettier": "@wordpress/prettier-config",
 	"devDependencies": {
 		"@wordpress/blocks": "~17.3.0",
 		"@wordpress/components": "~45.1.0",
@@ -50,7 +50,6 @@
 		"wp-deployer": "^3.0.0"
 	},
 	"packageManager": "pnpm@11.10.0",
-	"prettier": "@wordpress/prettier-config",
 	"engines": {
 		"node": "^24.15.0 || >=26.0.0"
 	},
