@@ -36,4 +36,4 @@ Setup, commands, coding conventions, and the quality gate are documented in [CON
 
 ## License
 
-This project is licensed under the [GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html).
+[GPLv2 or later](https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt)
