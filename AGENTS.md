@@ -34,7 +34,7 @@ composer run lint
 # Lint JavaScript
 pnpm run lint:js
 
-# Format JS/CSS/JSON/MJS with Prettier
+# Format supported files (JS, JSON, Markdown) with Prettier
 pnpm run format
 
 # Format PHP with PHPCBF
@@ -54,6 +54,7 @@ composer run format
 - Keep compatibility with PHP 7.4 and WordPress 6.3; do not use newer language or API features without a fallback.
 - Use the `date-today-nepali` text domain for all translatable strings.
 - Style: tabs, UTF-8, LF line endings, final newline (`.editorconfig`); short array syntax `[]` in PHP.
+- Prettier uses the shared `@wordpress/prettier-config` via the `prettier` field in `package.json`; do not add a Prettier rc file. `.prettierignore` skips YAML, lockfiles, minified files, dot-directories, and generated folders (`build/`, `vendor/`, `node_modules/`, `deploy/`, `dist/`).
 - Edit sources only: `src/` for JS and `app/` for PHP. Never edit generated or ignored folders (`build/`, `vendor/`, `node_modules/`, `deploy/`).
 
 ## Quality gate
