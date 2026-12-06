@@ -3,8 +3,8 @@
  * Plugin Name: Date Today Nepali
  * Plugin URI: https://www.nilambar.net/2013/10/date-today-nepali-wordpress-plugin.html
  * Description: A small widget plugin to display Nepali date.
- * Version: 4.0.3
- * Requires at least: 6.3
+ * Version: 5.0.0
+ * Requires at least: 6.6
  * Requires PHP: 7.4
  * Author: Nilambar Sharma
  * Author URI: https://www.nilambar.net/
@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'DATE_TODAY_NEPALI_VERSION', '4.0.3' );
+define( 'DATE_TODAY_NEPALI_VERSION', '5.0.0' );
 define( 'DATE_TODAY_NEPALI_BASE_NAME', basename( __DIR__ ) );
 define( 'DATE_TODAY_NEPALI_BASE_FILEPATH', __FILE__ );
 define( 'DATE_TODAY_NEPALI_BASE_FILENAME', plugin_basename( __FILE__ ) );
