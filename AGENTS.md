@@ -1,0 +1,70 @@
+# AGENTS.md
+
+Guidance for AI coding agents working in this repository. Follow it together with the existing config files.
+
+## Overview
+
+Date Today Nepali is a WordPress plugin that converts the current date to Bikram Sambat (Nepali date) and displays it through a block and a widget. PHP 7.4+ code lives under the `DateTodayNepali` namespace (`app/`), while the block editor UI is React in `src/`, built with `@wordpress/scripts`.
+
+## Setup
+
+Requirements: Node.js >= 22 (see `.nvmrc`), pnpm 11, PHP >= 7.4, Composer.
+
+```sh
+pnpm install
+composer install
+```
+
+No environment variables are needed (`.env.example` is empty). `node_modules/`, `vendor/`, `build/`, and `deploy/` are gitignored.
+
+## Commands
+
+Run from the repository root.
+
+```sh
+# Build JS/block assets into build/
+pnpm run build
+
+# Build in watch mode
+pnpm run dev
+
+# Lint PHP (parallel-lint + PHPCS)
+composer run lint
+
+# Lint JavaScript
+pnpm run lint:js
+
+# Format JS/CSS/JSON/MJS with Prettier
+pnpm run format
+
+# Format PHP with PHPCBF
+composer run format
+
+# Test
+# No test suite is configured in this repository.
+
+# Typecheck
+# No typechecker is configured in this repository.
+```
+
+## Conventions
+
+- PHP is PSR-4: `DateTodayNepali\` maps to `app/` (see `composer.json`). Group classes by feature (`Core`, `Admin`, `Blocks`, `Widgets`, `Common`) and register every service in `Init::get_services()`; classes with a `register()` method are initialized automatically.
+- Import PHP classes, functions, and constants with `use` statements: no grouped use, no leading backslash, alphabetically sorted.
+- Keep compatibility with PHP 7.4 and WordPress 6.3; do not use newer language or API features without a fallback.
+- Use the `date-today-nepali` text domain for all translatable strings.
+- Style: tabs, UTF-8, LF line endings, final newline (`.editorconfig`); short array syntax `[]` in PHP.
+- Edit sources only: `src/` for JS and `app/` for PHP. Never edit generated or ignored folders (`build/`, `vendor/`, `node_modules/`, `deploy/`).
+
+## Quality gate
+
+Run this exact sequence before declaring a task complete. Every command MUST exit with code 0.
+
+```sh
+pnpm run format
+composer validate
+composer run lint
+pnpm run build
+```
+
+`pnpm run lint:js` is not part of the gate because it currently fails on pre-existing errors in `src/` (unresolved `@wordpress/*` imports, JSDoc types). Run it on the files you change and do not add new errors.
