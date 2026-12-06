@@ -64,7 +64,6 @@ Run this exact sequence before declaring a task complete. Every command MUST exi
 pnpm run format
 composer validate
 composer run lint
+pnpm run lint:js
 pnpm run build
 ```
-
-`pnpm run lint:js` is not part of the gate because it currently fails on pre-existing errors in `src/` (`@wordpress/*` imports not listed in `package.json`, undefined JSDoc types). Run it on the files you change and do not add new errors.

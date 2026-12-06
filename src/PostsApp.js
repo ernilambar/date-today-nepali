@@ -1,7 +1,7 @@
-import React from 'react';
+import { Component } from '@wordpress/element';
 import { Spinno } from 'spinno';
 
-class PostsApp extends React.Component {
+class PostsApp extends Component {
 	constructor( props ) {
 		super( props );
 
