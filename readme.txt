@@ -4,7 +4,7 @@ Contributors: nilambar
 Donate link: https://www.nilambar.net/2013/10/date-today-nepali-wordpress-plugin.html
 Tags: nepali, date, widget, nepali date, bikram sambat
 Requires at least: 6.3
-Tested up to: 7.0
+Tested up to: 7.1
 Stable tag: 4.0.2
 Requires PHP: 7.4
 License: GPLv2 or later
