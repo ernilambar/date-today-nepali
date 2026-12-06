@@ -2,16 +2,21 @@ name: 'Plugin Check'
 
 on:
   pull_request:
-    paths-ignore:
-      - '**.md'
-      - '.claude/**'
-  push:
-    branches:
-      - main
-      - master
-    paths-ignore:
-      - '**.md'
-      - '.claude/**'
+    paths:
+      - 'app/**'
+      - 'src/**'
+      - 'languages/**'
+      - 'composer.json'
+      - 'composer.lock'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'webpack.config.js'
+      - '.nvmrc'
+      - '.packtorrc.json'
+      - 'readme.txt'
+      - 'date-today-nepali.php'
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
