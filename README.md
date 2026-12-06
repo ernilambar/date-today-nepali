@@ -1,7 +1,7 @@
 # Date Today Nepali
 
 ![WordPress Plugin: Requires WP 6.3](https://img.shields.io/badge/WordPress%20Plugin-Requires%20WP%206.3-blue.svg)
-![Tested up to: WP 6.9](https://img.shields.io/badge/Tested%20up%20to-WP%206.9-brightgreen.svg)
+![Tested up to: WP 7.2](https://img.shields.io/badge/Tested%20up%20to-WP%207.2-brightgreen.svg)
 ![PHP: Requires PHP 7.4](https://img.shields.io/badge/PHP-Requires%20PHP%207.4-8892BF.svg)
 ![License: GPLv2 or later](https://img.shields.io/badge/License-GPLv2%20or%20later-yellowgreen.svg)
 
@@ -30,34 +30,9 @@ Go to **Appearance > Widgets**, add the **Date Display Widget** to any widget ar
 | `D, d F`   | आइत, १८ जेठ         |
 | `Y F d, l` | २०७७ जेठ १८, आइतबार |
 
-## Development
+## Contributing
 
-### Requirements
-
-- Node.js >= 24.15
-- pnpm >= 11
-- PHP >= 7.4
-- Composer
-
-### Setup
-
-```sh
-git clone https://github.com/ernilambar/date-today-nepali.git
-cd date-today-nepali
-pnpm install
-composer install
-```
-
-### Commands
-
-| Command            | Description                   |
-| ------------------ | ----------------------------- |
-| `pnpm run dev`     | Start webpack in watch mode   |
-| `pnpm run build`   | Production build              |
-| `pnpm run deploy`  | Build and package for release |
-| `pnpm run lint:js` | Lint JavaScript               |
-| `pnpm run format`  | Format files with Prettier    |
-| `pnpm run pot`     | Generate translation template |
+Setup, commands, coding conventions, and the quality gate are documented in [CONTRIBUTING.md](CONTRIBUTING.md). For bugs and feature ideas, open an issue or use the [support forum](https://wordpress.org/support/plugin/date-today-nepali/).
 
 ## License
 

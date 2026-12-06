@@ -47,6 +47,14 @@ composer run format
 # No typechecker is configured in this repository.
 ```
 
+## Versioning
+
+Always bump versions with `pnpm run version` (`easy-replace-in-files`), which copies `version` from `package.json` into every versioned file. Never edit those strings by hand.
+
+1. Set the new version in `package.json` (or run `pnpm version <x.y.z> --no-git-tag-version`).
+2. Run `pnpm run version`. It updates `readme.txt` (`Stable tag`), the plugin header and `DATE_TODAY_NEPALI_VERSION` constant in `date-today-nepali.php`, and `src/block.json`.
+3. Add the changelog entry in `readme.txt` and run `pnpm run pot` to refresh the template's `Project-Id-Version`.
+
 ## Conventions
 
 - PHP is PSR-4: `DateTodayNepali\` maps to `app/` (see `composer.json`). Group classes by feature (`Core`, `Admin`, `Blocks`, `Widgets`, `Common`) and register every service in `Init::get_services()`; classes with a `register()` method are initialized automatically.
