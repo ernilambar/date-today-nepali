@@ -23,7 +23,7 @@
 		"predeploy": "pnpm run clean && pnpm run vendor && pnpm run build",
 		"deploy": "packtor",
 		"dev": "wp-scripts start",
-		"format": "prettier \"**/*.{cjs,css,json,mjs}\" --write --log-level warn",
+		"format": "prettier . --write --log-level warn",
 		"lint:js": "wp-scripts lint-js ./src *.js",
 		"lint:js:fix": "wp-scripts lint-js ./src *.js --fix",
 		"lint-pkg-json": "wp-scripts lint-pkg-json",
@@ -50,6 +50,7 @@
 		"wp-deployer": "^3.0.0"
 	},
 	"packageManager": "pnpm@11.10.0",
+	"prettier": "@wordpress/prettier-config",
 	"engines": {
 		"node": "^24.15.0 || >=26.0.0"
 	},

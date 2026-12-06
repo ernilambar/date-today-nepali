@@ -19,15 +19,15 @@ Go to **Appearance > Widgets**, add the **Date Display Widget** to any widget ar
 
 ### Date Formats
 
-| Format | Example |
-|--------|---------|
-| `d F Y` | १८ जेठ २०७७ |
-| `F d, Y` | जेठ १८, २०७७ |
-| `Y F d` | २०७७ जेठ १८ |
+| Format     | Example             |
+| ---------- | ------------------- |
+| `d F Y`    | १८ जेठ २०७७         |
+| `F d, Y`   | जेठ १८, २०७७        |
+| `Y F d`    | २०७७ जेठ १८         |
 | `l, d F Y` | आइतबार, १८ जेठ २०७७ |
-| `d.m.y` | १८.०२.७७ |
-| `Y.m.d` | २०७७.०२.१८ |
-| `D, d F` | आइत, १८ जेठ |
+| `d.m.y`    | १८.०२.७७            |
+| `Y.m.d`    | २०७७.०२.१८          |
+| `D, d F`   | आइत, १८ जेठ         |
 | `Y F d, l` | २०७७ जेठ १८, आइतबार |
 
 ## Development
@@ -50,14 +50,14 @@ composer install
 
 ### Commands
 
-| Command | Description |
-|---------|-------------|
-| `pnpm run dev` | Start webpack in watch mode |
-| `pnpm run build` | Production build |
-| `pnpm run deploy` | Build and package for release |
-| `pnpm run lint:js` | Lint JavaScript |
-| `pnpm run format` | Format files with Prettier |
-| `pnpm run pot` | Generate translation template |
+| Command            | Description                   |
+| ------------------ | ----------------------------- |
+| `pnpm run dev`     | Start webpack in watch mode   |
+| `pnpm run build`   | Production build              |
+| `pnpm run deploy`  | Build and package for release |
+| `pnpm run lint:js` | Lint JavaScript               |
+| `pnpm run format`  | Format files with Prettier    |
+| `pnpm run pot`     | Generate translation template |
 
 ## License
 
