@@ -58,6 +58,7 @@ Nice, make a post on the [Support Forum](https://wordpress.org/support/plugin/da
 = 5.0.0 - 06 Dec 2026 =
 * WP 7.2 compatibility
 * Breaking change: Requirement is now WP 6.6
+* Fix date showing previous day by using site timezone
 * Update dependencies
 
 = 4.0.2 - 08 Jul 2026 =
@@ -175,4 +176,6 @@ Nice, make a post on the [Support Forum](https://wordpress.org/support/plugin/da
 * First release
 
 == Upgrade Notice ==
-Date Today Nepali
+
+= 5.0.0 =
+Requires WordPress 6.6 or higher.

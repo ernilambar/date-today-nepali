@@ -48,7 +48,7 @@ Registers every service in `Init::get_services()`; classes with a `register()` m
 - Edit sources only: `src/` for JavaScript, `app/` for PHP. Never edit `build/`, `vendor/`, `node_modules/`, or `deploy/`.
 - PHP is PSR-4: `DateTodayNepali\` maps to `app/`.
 - Import PHP classes, functions, and constants with `use` statements: no grouped use, no leading backslash, alphabetically sorted.
-- Keep compatibility with PHP 7.4 and WordPress 6.3.
+- Keep compatibility with PHP 7.4 and WordPress 6.6.
 - Use the `date-today-nepali` text domain for all translatable strings.
 - Style: tabs, UTF-8, LF line endings, final newline (`.editorconfig`); short array syntax `[]` in PHP.
 - Prettier uses `@wordpress/prettier-config` from `package.json`; do not add a Prettier rc file.

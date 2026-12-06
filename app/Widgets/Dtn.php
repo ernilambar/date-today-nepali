@@ -54,13 +54,13 @@ class Dtn extends WP_Widget {
 
 		$obj = new NepaliDate();
 
-		$date_arr = explode( '-', gmdate( 'Y-m-d' ) );
+		$date_arr = explode( '-', wp_date( 'Y-m-d' ) );
 
 		$date_details = $obj->getDetails( $date_arr[0], $date_arr[1], $date_arr[2], 'ad', $display_language );
 
-		$formatted_date = $obj->getFormattedDate( $date_details, esc_attr( $display_format ) );
+		$formatted_date = $obj->getFormattedDate( $date_details, $display_format );
 
-		echo $formatted_date; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		echo esc_html( $formatted_date );
 
 		echo $args['after_widget']; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 	}
@@ -78,7 +78,7 @@ class Dtn extends WP_Widget {
 		$instance = $old_instance;
 
 		$instance['title']            = sanitize_text_field( $new_instance['title'] );
-		$instance['display_language'] = sanitize_text_field( $new_instance['display_language'] );
+		$instance['display_language'] = in_array( $new_instance['display_language'], [ 'np', 'en' ], true ) ? $new_instance['display_language'] : 'en';
 		$instance['display_format']   = sanitize_text_field( $new_instance['display_format'] );
 
 		return $instance;

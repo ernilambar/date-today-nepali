@@ -28,7 +28,7 @@
 	<arg name="parallel" value="8"/><!-- Enables parallel processing when available for faster results. -->
 
 	<!-- Minimum support WP Version. -->
-	<config name="minimum_wp_version" value="6.3"/>
+	<config name="minimum_wp_version" value="6.6"/>
 
 	<!-- Don't worry about files that don't contain any code -->
 	<rule ref="Internal.NoCodeFound">
@@ -98,7 +98,7 @@
 	<rule ref="PHPCompatibilityWP"/>
 
 	<!-- PHP version check. -->
-	<config name="testVersion" value="7.2-"/>
+	<config name="testVersion" value="7.4-"/>
 
 	<!-- Disallows grouped use declarations. -->
 	<rule ref="SlevomatCodingStandard.Namespaces.DisallowGroupUse" />

@@ -59,7 +59,7 @@ Always bump versions with `pnpm run version` (`easy-replace-in-files`), which co
 
 - PHP is PSR-4: `DateTodayNepali\` maps to `app/` (see `composer.json`). Group classes by feature (`Core`, `Admin`, `Blocks`, `Widgets`, `Common`) and register every service in `Init::get_services()`; classes with a `register()` method are initialized automatically.
 - Import PHP classes, functions, and constants with `use` statements: no grouped use, no leading backslash, alphabetically sorted.
-- Keep compatibility with PHP 7.4 and WordPress 6.3; do not use newer language or API features without a fallback.
+- Keep compatibility with PHP 7.4 and WordPress 6.6; do not use newer language or API features without a fallback.
 - Use the `date-today-nepali` text domain for all translatable strings.
 - Style: tabs, UTF-8, LF line endings, final newline (`.editorconfig`); short array syntax `[]` in PHP.
 - Prettier uses the shared `@wordpress/prettier-config` via the `prettier` field in `package.json`; do not add a Prettier rc file. `.prettierignore` skips YAML, lockfiles, minified files, dot-directories, and generated folders (`build/`, `vendor/`, `node_modules/`, `deploy/`, `dist/`).

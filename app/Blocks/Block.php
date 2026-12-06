@@ -39,11 +39,11 @@ class Block {
 
 					$obj = new NepaliDate();
 
-					$date_arr = explode( '-', gmdate( 'Y-m-d' ) );
+					$date_arr = explode( '-', wp_date( 'Y-m-d' ) );
 
 					$date_details = $obj->getDetails( $date_arr[0], $date_arr[1], $date_arr[2], 'ad', $attributes['displayLanguage'] );
 
-					$formatted_date = $obj->getFormattedDate( $date_details, esc_attr( $attributes['displayFormat'] ) );
+					$formatted_date = $obj->getFormattedDate( $date_details, $attributes['displayFormat'] );
 					?>
 					<div <?php echo wp_kses_data( get_block_wrapper_attributes() ); ?>>
 						<?php echo esc_html( $formatted_date ); ?>

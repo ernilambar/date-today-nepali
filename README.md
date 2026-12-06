@@ -1,6 +1,6 @@
 # Date Today Nepali
 
-![WordPress Plugin: Requires WP 6.3](https://img.shields.io/badge/WordPress%20Plugin-Requires%20WP%206.3-blue.svg)
+![WordPress Plugin: Requires WP 6.6](https://img.shields.io/badge/WordPress%20Plugin-Requires%20WP%206.6-blue.svg)
 ![Tested up to: WP 7.2](https://img.shields.io/badge/Tested%20up%20to-WP%207.2-brightgreen.svg)
 ![PHP: Requires PHP 7.4](https://img.shields.io/badge/PHP-Requires%20PHP%207.4-8892BF.svg)
 ![License: GPLv2 or later](https://img.shields.io/badge/License-GPLv2%20or%20later-yellowgreen.svg)

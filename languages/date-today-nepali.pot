@@ -16,9 +16,9 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: date-today-nepali.php:3
-#: app/Admin/Admin.php:80
-#: app/Admin/Admin.php:83
-#: app/Admin/Admin.php:199
+#: app/Admin/Admin.php:82
+#: app/Admin/Admin.php:85
+#: app/Admin/Admin.php:201
 msgid "Date Today Nepali"
 msgstr ""
 
@@ -42,13 +42,17 @@ msgstr ""
 msgid "https://www.nilambar.net/"
 msgstr ""
 
+#: app/Admin/Admin.php:69
+msgid "Not found."
+msgstr ""
+
 #. translators: %s: Version
-#: app/Admin/Admin.php:82
+#: app/Admin/Admin.php:84
 #, php-format
 msgid "Version: %s"
 msgstr ""
 
-#: app/Admin/Admin.php:222
+#: app/Admin/Admin.php:224
 msgid "Welcome"
 msgstr ""
 

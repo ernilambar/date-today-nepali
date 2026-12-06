@@ -45,7 +45,9 @@ class Admin {
 			[
 				'methods'             => 'GET',
 				'callback'            => [ $this, 'get_rest_posts_callback' ],
-				'permission_callback' => '__return_true',
+				'permission_callback' => function () {
+					return current_user_can( 'manage_options' );
+				},
 			]
 		);
 	}
@@ -64,7 +66,7 @@ class Admin {
 			return new WP_REST_Response( $posts, 200 );
 		}
 
-		return new WP_Error( 'not_found', 'Not found' );
+		return new WP_Error( 'not_found', esc_html__( 'Not found.', 'date-today-nepali' ), [ 'status' => 404 ] );
 	}
 
 	/**
@@ -248,6 +250,7 @@ class Admin {
 
 		$data = [
 			'rest_url' => rest_url( 'date-today-nepali/v1/posts' ),
+			'nonce'    => wp_create_nonce( 'wp_rest' ),
 		];
 
 		wp_enqueue_script( 'date-today-nepali-posts', DATE_TODAY_NEPALI_URL . '/build/posts.js', $script_asset['dependencies'], $script_asset['version'], true );

@@ -23,10 +23,16 @@ class PostsApp extends Component {
 		fetch( DTN_POSTS.rest_url, {
 			method: 'GET',
 			credentials: 'same-origin',
+			headers: {
+				'X-WP-Nonce': DTN_POSTS.nonce,
+			},
 		} )
 			.then( ( response ) => response.json() )
 			.then( ( postLists ) => {
 				this.setState( { postLists, loading: false } );
+			} )
+			.catch( () => {
+				this.setState( { loading: false } );
 			} );
 	}
 
