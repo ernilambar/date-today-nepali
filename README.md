@@ -34,7 +34,7 @@ Go to **Appearance > Widgets**, add the **Date Display Widget** to any widget ar
 
 ### Requirements
 
-- Node.js >= 22
+- Node.js >= 24.15
 - pnpm >= 11
 - PHP >= 7.4
 - Composer

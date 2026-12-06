@@ -12,7 +12,6 @@ on:
       - 'pnpm-lock.yaml'
       - 'pnpm-workspace.yaml'
       - 'webpack.config.js'
-      - '.nvmrc'
       - '.packtorrc.json'
       - 'readme.txt'
       - 'date-today-nepali.php'
@@ -46,7 +45,7 @@ jobs:
       - name: Use Node.js
         uses: actions/setup-node@v7
         with:
-          node-version-file: '.nvmrc'
+          node-version: '24'
           cache: 'pnpm'
 
       - name: Install dependencies

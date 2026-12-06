@@ -8,7 +8,7 @@ Date Today Nepali is a WordPress plugin that converts the current date to Bikram
 
 ## Setup
 
-Requirements: Node.js >= 22 (see `.nvmrc`), pnpm 11, PHP >= 7.4, Composer.
+Requirements: Node.js ^24.15.0 || >=26.0.0, pnpm 11, PHP >= 7.4, Composer.
 
 ```sh
 pnpm install
@@ -67,4 +67,4 @@ composer run lint
 pnpm run build
 ```
 
-`pnpm run lint:js` is not part of the gate because it currently fails on pre-existing errors in `src/` (unresolved `@wordpress/*` imports, JSDoc types). Run it on the files you change and do not add new errors.
+`pnpm run lint:js` is not part of the gate because it currently fails on pre-existing errors in `src/` (`@wordpress/*` imports not listed in `package.json`, undefined JSDoc types). Run it on the files you change and do not add new errors.
