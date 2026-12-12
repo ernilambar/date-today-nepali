@@ -55,125 +55,125 @@ Nice, make a post on the [Support Forum](https://wordpress.org/support/plugin/da
 
 == Changelog ==
 
-= 5.0.0 - 06 Dec 2026 =
-* WP 7.2 compatibility
-* Breaking change: Requirement is now WP 6.6
-* Fix date showing previous day by using site timezone
-* Update dependencies
+= 5.0.0 - 2026-12-06 =
+* Changed: WP 7.2 compatibility
+* Changed: Breaking change: Requirement is now WP 6.6
+* Changed: Update dependencies
+* Fixed: Date showing the previous day by using site timezone
 
-= 4.0.2 - 08 Jul 2026 =
-* Upgrade block API version
+= 4.0.2 - 2026-07-08 =
+* Changed: Upgrade block API version
 
-= 4.0.1 - 22 Dec 2025 =
-* WP 7.0 compatibility
+= 4.0.1 - 2025-12-22 =
+* Changed: WP 7.0 compatibility
 
-= 4.0.0 - 7 Dec 2025 =
-* Min PHP requirement 7.4
-* WP 6.9 compatibility
+= 4.0.0 - 2025-12-07 =
+* Changed: Minimum PHP requirement 7.4
+* Changed: WP 6.9 compatibility
 
-= 3.1.3 - 10 Sep 2025 =
-* WP compatibility
+= 3.1.3 - 2025-09-10 =
+* Changed: WP compatibility
 
-= 3.1.2 - 28 Jul 2024 =
-* Fix admin notice
+= 3.1.2 - 2024-07-28 =
+* Fixed: Admin notice
 
-= 3.1.1 - 22 Jul 2024 =
-* Fix styling in admin page
+= 3.1.1 - 2024-07-22 =
+* Fixed: Styling in admin page
 
-= 3.1.0 - 18 Jun 2024 =
-* Requirement: PHP 7.2
-* Update welcome library
+= 3.1.0 - 2024-06-18 =
+* Changed: PHP requirement 7.2
+* Changed: Update welcome library
 
-= 3.0.0 - 14 Jun 2024 =
-* Requirement: PHP 7.0; WP 6.3
-* Update dependencies
+= 3.0.0 - 2024-06-14 =
+* Changed: Requirements PHP 7.0 and WP 6.3
+* Changed: Update dependencies
 
-= 2.5.6 - 20 Dec 2023 =
-* Add blueprint
+= 2.5.6 - 2023-12-20 =
+* Added: Blueprint
 
-= 2.5.5 - 2 Aug 2023 =
-* Fix links
+= 2.5.5 - 2023-08-02 =
+* Fixed: Links
 
-= 2.5.4 - 23 May 2023 =
-* Update Admin Notice package
+= 2.5.4 - 2023-05-23 =
+* Changed: Update Admin Notice package
 
-= 2.5.3 - 5 May 2023 =
-* Update Nepali Date package
+= 2.5.3 - 2023-05-05 =
+* Changed: Update Nepali Date package
 
-= 2.5.2 - 19 Feb 2023 =
-* Fix PHP 8 issue
+= 2.5.2 - 2023-02-19 =
+* Fixed: PHP 8 issue
 
-= 2.5.1 - 6 Jan 2023 =
-* Fix PHP notice
+= 2.5.1 - 2023-01-06 =
+* Fixed: PHP notice
 
-= 2.5.0 - 4 Jan 2023 =
-* Add date block
+= 2.5.0 - 2023-01-04 =
+* Added: Date block
 
-= 2.4.6 - 21 Oct 2022 =
-* Fix ClassicPress compatibility
+= 2.4.6 - 2022-10-21 =
+* Fixed: ClassicPress compatibility
 
-= 2.4.3 - 10 Oct 2022 =
-* Update dashboard
-* Minor bug fixes
+= 2.4.3 - 2022-10-10 =
+* Changed: Update dashboard
+* Fixed: Minor bugs
 
-= 2.4.1 - 28 Aug 2022 =
-* Minor bug fixes
+= 2.4.1 - 2022-08-28 =
+* Fixed: Minor bugs
 
-= 2.4.0 - 30 Jul 2022 =
-* Refactor code
-* Minor bug fixes
+= 2.4.0 - 2022-07-30 =
+* Changed: Refactor code
+* Fixed: Minor bugs
 
-= 2.3.9 =
-* Minor bug fixes
+= 2.3.9 - 2022-06-29 =
+* Fixed: Minor bugs
 
-= 2.3.8 =
-* Minor bug fixes
+= 2.3.8 - 2022-06-29 =
+* Fixed: Minor bugs
 
-= 2.3.7 =
-* Minor bug fixes
+= 2.3.7 - 2022-03-30 =
+* Fixed: Minor bugs
 
-= 2.3.3 =
-* Fix date formatting issue
+= 2.3.3 - 2021-07-20 =
+* Fixed: Date formatting issue
 
-= 2.3.2 =
-* Minor bug fixes
+= 2.3.2 - 2021-03-16 =
+* Fixed: Minor bugs
 
-= 2.3.0 =
-* Minor bug fixes
+= 2.3.0 - 2020-06-09 =
+* Fixed: Minor bugs
 
-= 2.2.7 =
-* Minor bug fixes
+= 2.2.7 - 2020-05-24 =
+* Fixed: Minor bugs
 
-= 2.2.4 =
-* Minor bug fixes
+= 2.2.4 - 2020-02-04 =
+* Fixed: Minor bugs
 
-= 2.2.3 =
-* Minor bug fixes
+= 2.2.3 - 2019-12-20 =
+* Fixed: Minor bugs
 
-= 2.2.2 =
-* Minor bug fixes
+= 2.2.2 - 2019-02-13 =
+* Fixed: Minor bugs
 
-= 2.2.1 =
-* Minor bug fixes
+= 2.2.1 - 2016-06-19 =
+* Fixed: Minor bugs
 
-= 2.2 =
-* Minor bug fixes
+= 2.2 - 2015-12-17 =
+* Fixed: Minor bugs
 
-= 2.1 =
-* Minor bug fixes
+= 2.1 - 2015-12-16 =
+* Fixed: Minor bugs
 
-= 2.0.0 =
-* Convert constructor to PHP 5 style
-* Bug fixes
+= 2.0.0 - 2015-07-11 =
+* Changed: Convert constructor to PHP 5 style
+* Fixed: Bugs
 
-= 1.0.2 =
-* Bug fixes
+= 1.0.2 - 2015-07-10 =
+* Fixed: Bugs
 
-= 1.0.1 =
-* Minor bug fixes
+= 1.0.1 - 2015-07-09 =
+* Fixed: Minor bugs
 
-= 1.0.0 =
-* First release
+= 1.0.0 - 2015-07-07 =
+* Added: First release
 
 == Upgrade Notice ==
 

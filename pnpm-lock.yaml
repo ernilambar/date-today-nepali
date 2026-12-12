@@ -8,6 +8,9 @@ importers:
 
   .:
     devDependencies:
+      '@nilambar/flatlog':
+        specifier: 3.1.0
+        version: 3.1.0
       '@wordpress/block-editor':
         specifier: ~20.2.0
         version: 20.2.0(@date-fns/tz@1.5.0)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
@@ -1023,6 +1026,11 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
+
+  '@nilambar/flatlog@3.1.0':
+    resolution: {integrity: sha512-bk4vBSnMgvnXb3n/CrU18GVky1p5wFegA9Ib2jU5PJPmwsu7oQRt6VQQBWF3RLMzB5///BN0zAyiJDpfnhyHYg==}
+    engines: {node: '>=22'}
+    hasBin: true
 
   '@noble/hashes@1.8.0':
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
@@ -7912,6 +7920,11 @@ snapshots:
       '@emnapi/runtime': 1.10.0
       '@tybys/wasm-util': 0.10.3
     optional: true
+
+  '@nilambar/flatlog@3.1.0':
+    dependencies:
+      minimist: 1.2.8
+      semver: 7.8.5
 
   '@noble/hashes@1.8.0': {}
 
