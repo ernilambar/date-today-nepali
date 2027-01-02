@@ -19,6 +19,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    cooldown:
+      default-days: 7
     groups:
       minor-and-patch:
         patterns:
@@ -34,6 +36,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    cooldown:
+      default-days: 7
     groups:
       minor-and-patch:
         patterns:
